@@ -1,22 +1,22 @@
 :root {
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-  --bg: #000f08;
-  --bg-alt: #04180f;
-  --surface: #071d13;
-  --line: #1b3a29;
+  --bg: #0b0b0c;
+  --bg-alt: #141416;
+  --surface: #1a1a1d;
+  --line: #2e2e32;
   --text: #f2f0ec;
-  --text-muted: #8fa89a;
-  --red: #fb3640;
-  --red-bright: #ff5c66;
-  --red-dark: #b3202a;
-  --red-tint: rgba(251, 54, 64, .12);
-  --brand-rgb: 251, 54, 64;
+  --text-muted: #8a8d93;
+  --red: #c8102e;
+  --red-bright: #e8324a;
+  --red-dark: #8f0c22;
+  --red-tint: rgba(200, 16, 46, .12);
+  --brand-rgb: 200, 16, 46;
   --max-width: 1140px;
   --font-heading: "Oswald", "Inter", sans-serif;
   --font-body: "Inter", sans-serif;
   --cut: 10px;
   --red-glow: rgba(var(--brand-rgb), .3);
-  --card-grad: linear-gradient(160deg, #071d13 0%, #06180f 100%);
+  --card-grad: linear-gradient(160deg, #1a1a1d 0%, #0b0b0c 100%);
 }
 
 * { box-sizing: border-box; }
@@ -116,7 +116,7 @@ ul, ol { padding: 0; margin: 0; list-style: none; }
 
 .btn-primary {
   background: linear-gradient(180deg, var(--red-bright), var(--red));
-  color: #000f08;
+  color: #0b0b0c;
   box-shadow: 0 10px 24px -8px rgba(var(--brand-rgb), .6);
 }
 .btn-primary:hover { box-shadow: 0 14px 28px -8px rgba(var(--brand-rgb), .75); }
@@ -141,7 +141,7 @@ ul, ol { padding: 0; margin: 0; list-style: none; }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(0, 15, 8, .97);
+  background: rgba(11, 11, 12, .97);
   border-bottom: 1px solid var(--line);
 }
 
@@ -994,7 +994,7 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 60%, rgba(0, 15, 8, .45) 100%);
+  background: linear-gradient(180deg, transparent 60%, rgba(11, 11, 12, .45) 100%);
   pointer-events: none;
 }
 .about-text {
@@ -1316,7 +1316,7 @@ body {
 :root { --card-grad: var(--surface); --red-glow: transparent; }
 
 .btn { clip-path: none; border-radius: 3px; letter-spacing: .05em; }
-.btn-primary { background: var(--red); color: #000f08; box-shadow: none; }
+.btn-primary { background: var(--red); color: #0b0b0c; box-shadow: none; }
 .btn-ghost { border-radius: 3px; }
 @media (hover: hover) and (pointer: fine) {
   .btn:hover { transform: none; }

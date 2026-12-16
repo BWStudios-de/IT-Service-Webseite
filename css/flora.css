@@ -1,19 +1,19 @@
 /* =============================================================
    Gestaltung "schwarze Galerie": tiefe Fläche, feine Linien, abgerundete Karten, keine Schatten,
    keine Verläufe, Serifen-Überschriften mit einem kursiven Wort. Farbe kommt nur von Imperial und von den Bildern.
-   Farben: Night #000F08 (Fläche) und Imperial #FB3640 (Akzent). Wird nach style.css geladen und überschreibt dessen Look.
+   Farben: Night #0B0B0C (Fläche) und Imperial #C8102E (Akzent). Wird nach style.css geladen und überschreibt dessen Look.
    ============================================================= */
 
 :root {
-  --night: #000f08;
-  --carbon: #0b1f15;      /* Karten und Felder: eine Stufe über der Fläche */
-  --graphite: #12301f;    /* verschachtelte Flächen */
-  --slate: #5d776a;
-  --ash: #8aa294;         /* Nebentext */
-  --fog: #b6c6bd;         /* Fließtext gedämpft */
-  --bone: #eef2ee;        /* Haupttext */
-  --imperial: #fb3640;
-  --hairline: rgba(182, 198, 189, .28);
+  --night: #0b0b0c;
+  --carbon: #1a1a1d;      /* Karten und Felder: eine Stufe über der Fläche */
+  --graphite: #242427;    /* verschachtelte Flächen */
+  --slate: #6e7075;
+  --ash: #8a8d93;         /* Nebentext */
+  --fog: #c4c6ca;         /* Fließtext gedämpft */
+  --bone: #f2f2f0;        /* Haupttext */
+  --imperial: #c8102e;
+  --hairline: rgba(138, 141, 147, .28);
 
   --bg: var(--night);
   --bg-alt: var(--night);
@@ -23,9 +23,9 @@
   --text-muted: var(--ash);
   --red: var(--imperial);
   --red-bright: var(--imperial);
-  --red-dark: #c6232d;
-  --red-tint: rgba(251, 54, 64, .12);
-  --brand-rgb: 251, 54, 64;
+  --red-dark: #8f0c22;
+  --red-tint: rgba(200, 16, 46, .12);
+  --brand-rgb: 200, 16, 46;
   --card-grad: var(--carbon);
   --red-glow: transparent;
   --cut: 0px;
@@ -62,7 +62,7 @@ p { color: var(--fog); }
 a { color: inherit; }
 
 /* Kopfleiste: ruhig, ohne Linie */
-.site-header { background: rgba(0, 15, 8, .92); border-bottom: 0; }
+.site-header { background: rgba(11, 11, 12, .92); border-bottom: 0; }
 .site-header::after { display: none; }
 .header-inner { gap: 24px; }
 .main-nav a { font-family: var(--font-body); font-size: .875rem; font-weight: 400; letter-spacing: -.001em; color: var(--bone); padding: 8px 10px; }
@@ -86,7 +86,7 @@ a { color: inherit; }
 }
 .btn:hover, .btn:focus-visible { transform: none; box-shadow: none; background: var(--carbon); }
 .btn-primary, .nav-cta { background: var(--imperial); color: var(--night) !important; border-color: var(--imperial); border-radius: 9999px; padding: 10px 20px; }
-.btn-primary:hover, .nav-cta:hover { background: #ff5560; border-color: #ff5560; filter: none; transform: none; }
+.btn-primary:hover, .nav-cta:hover { background: #e8324a; border-color: #e8324a; filter: none; transform: none; }
 .btn-ghost { background: transparent; }
 .btn-ghost:hover { border-color: var(--bone); color: var(--bone); background: var(--carbon); }
 .btn-fill { background: var(--carbon); border-color: var(--hairline); color: var(--bone); }
